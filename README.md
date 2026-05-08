@@ -6,21 +6,162 @@ A professional task management application built for the FirstStep Team. Manage 
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=for-the-badge&logo=typescript)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-4-38bdf8?style=for-the-badge&logo=tailwind-css)
 
+## 📸 Screenshots
+
+### Homepage
+![Homepage](screenshots/homepage.png)
+*Welcome page with branding and quick access to sign in or view the task board*
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+*Overview with stats, my tasks, and recent activity feed*
+
+### Kanban Board
+![Kanban Board](screenshots/board.png)
+*Full Kanban board with 4 columns: To Do, In Progress, Review, and Done*
+
+### Task Cards
+![Task Cards Detail](screenshots/board-cards.png)
+*Rich task cards with cover images, progress bars, assignees, comments, and due dates*
+
+### Team Directory
+![Team Directory](screenshots/team.png)
+*Team members table with load balancing and top contributors*
+
+### Activity Timeline
+![Activity Feed](screenshots/activity.png)
+*Complete activity timeline with comments, status changes, and system logs*
+
+### Settings - User Management
+![Settings Users](screenshots/settings-users.png)
+*User management with roles (Admin, Editor, Viewer) and invite functionality*
+
+### Settings - Project Configuration
+![Settings Projects](screenshots/settings-projects.png)
+*Project configuration with categories, status options, and priority levels*
+
+### Settings - Automation
+![Settings Automation](screenshots/settings-automation.png)
+*Automation triggers with toggle switches for email notifications*
+
+### Login Page
+![Login](screenshots/login.png)
+*Clean login page with social auth options and test credentials*
+
+### Sign Up Page
+![Sign Up](screenshots/signup.png)
+*User registration with email/password and social auth options*
+
+---
+
+> **Note:** To add screenshots, capture images from http://localhost:3000 and save them to the `screenshots/` directory. See [screenshots/README.md](screenshots/README.md) for detailed instructions.
+
+---
+
 ## 🚀 Features
 
 ### ✅ Complete Frontend
-- **Dashboard** - Overview with stats, my tasks, and recent activity
-- **Kanban Board** - Drag-drop task management with 4 columns (To Do, In Progress, Review, Done)
-- **Team Directory** - Team members with load balancing and top contributors
-- **Activity Timeline** - Complete activity feed with comments and system logs
-- **Settings** - User management, project config, automation, and security
-- **Authentication** - Login and signup pages with social auth UI
+
+#### 📊 Dashboard
+- **Overview Stats** - Total tasks, in progress, overdue, and completed counts
+- **My Tasks Widget** - Personal task list with status and priority badges
+- **Recent Activity Feed** - Team activity with avatars and timestamps
+- **Quick Actions** - Easy access to create tasks and view board
+
+#### 🎯 Kanban Board
+- **4 Column Layout** - To Do, In Progress, Review, Done
+- **Rich Task Cards** with:
+  - Cover images for visual tasks
+  - Progress bars (0-100%)
+  - Assignee avatars (single or multiple)
+  - Priority badges (High, Medium, Low)
+  - Comment counts
+  - Attachment indicators
+  - Due dates with overdue highlighting
+- **Task IDs** - Unique identifiers (GSD-XXX format)
+- **Add Card Buttons** - Quick task creation in any column
+- **Column Badges** - Task count per column
+- **Filters** - By status, assignee, priority, project
+
+#### 👥 Team Directory
+- **Team Members Table** with columns:
+  - Name with avatar
+  - Email address
+  - Role (Admin, Member, Viewer)
+  - Status (Active, Pending)
+  - Active task count
+  - Actions menu
+- **Load Balance Widget** - Average tasks per member (7.4)
+- **Top Contributors** - Leaderboard with task counts
+- **Invite Member** - User invitation functionality
+- **Search & Filter** - Find team members quickly
+- **Pagination** - Showing 5 of 24 members
+
+#### ⚡ Activity Timeline
+- **Grouped Timeline** - By date (Today, Yesterday, etc.)
+- **Activity Types**:
+  - Status changes with color coding
+  - Priority updates
+  - Task assignments (with automation badges)
+  - Comments with full text display
+  - File uploads with filenames
+- **Activity Summary** - Stats for all activity types
+- **Most Active Members** - Top contributors by actions
+- **User Attribution** - Profile pictures and names
+
+#### ⚙️ Settings (4 Tabs)
+- **User Management**:
+  - User table with role badges
+  - Invite new members
+  - Edit user roles (Admin, Editor, Viewer)
+  - Status management (Active, Pending)
+- **Project Configuration**:
+  - Categories (Marketing, Engineering, HR, Strategic)
+  - Status options with color indicators
+  - Priority levels (Critical, High, Medium, Low)
+  - Edit flow functionality
+- **Automation Triggers**:
+  - Task Assignment notifications (toggle)
+  - Comment notifications (toggle)
+  - Status change alerts (toggle)
+  - Email template management
+- **Security Settings**:
+  - Two-factor authentication
+  - Session timeout controls
+  - Data export options
+
+#### 🔐 Authentication
+- **Login Page**:
+  - Email/Password authentication
+  - Social auth (Google, GitHub)
+  - Forgot password link
+  - Test credentials displayed
+- **Sign Up Page**:
+  - User registration form
+  - Password requirements
+  - Terms & Privacy acceptance
+  - Social auth options
 
 ### 🎨 Design
-- **FirstStep Brand Colors** - Custom color palette matching brand guidelines
-- **Responsive Layout** - Works on desktop and tablet
-- **Professional UI** - Built with Radix UI primitives
-- **Inter Font** - Clean, modern typography
+
+#### FirstStep Brand Identity
+- **Deep Blue (#0039A6)** - Primary actions, active navigation
+- **Secondary Blue (#007BFF)** - Interactive elements, In Progress status
+- **Navy (#1B2559)** - All headings and titles
+- **Background Grey (#F4F7FE)** - Page canvas
+- **Border Grey (#E2E8F0)** - Card dividers, table borders
+- **Success Green (#05CD99)** - Done status, success states
+- **Warning Amber (#FFB547)** - Review status, medium priority
+- **Error Red (#EE5D50)** - High priority, overdue dates
+
+#### UI/UX Features
+- **Responsive Layout** - Desktop and tablet optimized
+- **Professional Components** - Built with Radix UI primitives
+- **Inter Font** - Modern, readable typography
+- **Consistent Spacing** - 4px, 8px, 12px, 16px grid
+- **Smooth Transitions** - Hover states and animations
+- **Accessible** - WCAG AA compliant colors and contrast
+- **Icon System** - Lucide React icons throughout
 
 ### 🏗️ Technical Stack
 - **Framework:** Next.js 15 (App Router)
